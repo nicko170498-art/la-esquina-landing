@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>La Esquina | Carnicería Córdoba Centro | Pedí por WhatsApp</title>
+    <meta name="description" content="La Esquina: carnicería Córdoba Centro y distribuidora de carne Córdoba. Venta al público, carne por mayor Córdoba y envíos de carne Córdoba Centro." />
+    <meta name="keywords" content="carnicería Córdoba Centro, distribuidora de carne Córdoba, carne por mayor Córdoba, milanesas por mayor Córdoba, carne molida Córdoba, envíos de carne Córdoba Centro" />
+    <meta property="og:title" content="La Esquina | Carne, pollo y elaborados en Córdoba Centro" />
+    <meta property="og:description" content="Pedí por WhatsApp. Venta al público y precios especiales para comercios." />
+    <meta property="og:type" content="website" />
+    <style>
+      :root {
+        --bg: #0b0b0b;
+        --surface: #131313;
+        --surface-soft: #171717;
+        --text: #f7f7f7;
+        --muted: #c5c5c5;
+        --brand: #8f1212;
+        --brand-hover: #7a1010;
+        --line: #262626;
+        --accent: #9fd3bc;
+        --radius: 16px;
+        --max: 1100px;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.4;
+      }
+      img { max-width: 100%; display: block; }
+      .container { width: min(100% - 2rem, var(--max)); margin-inline: auto; }
+      .section { padding: 3.2rem 0; }
+      .header {
+        position: sticky; top: 0; z-index: 5;
+        backdrop-filter: blur(8px);
+        background: rgba(11, 11, 11, 0.85);
+        border-bottom: 1px solid var(--line);
+      }
+      .header-inner {
+        min-height: 68px;
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 0.9rem;
+      }
+      .brand { font-weight: 800; letter-spacing: 0.3px; }
+      .brand-sub { color: var(--muted); font-size: 0.85rem; }
+      .hero {
+        min-height: 76vh;
+        display: grid;
+        align-items: end;
+        padding: 4rem 0;
+        background:
+          linear-gradient(180deg, rgba(0,0,0,.38), rgba(0,0,0,.72)),
+          url('https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+      }
+      .hero-card {
+        max-width: 730px;
+        background: rgba(10,10,10,.62);
+        border: 1px solid rgba(255,255,255,.12);
+        border-radius: var(--radius);
+        padding: 1.4rem;
+      }
+      h1, h2, h3, p { margin: 0; }
+      h1 { font-size: clamp(1.9rem, 4.4vw, 3rem); line-height: 1.12; }
+      .hero p { color: #e4e4e4; margin-top: 0.8rem; }
+      .trust { color: var(--accent); margin-top: 0.75rem; font-weight: 600; font-size: .95rem; }
+      .actions { display: flex; gap: .7rem; flex-wrap: wrap; margin-top: 1rem; }
+      .btn {
+        border: 0; border-radius: 12px;
+        padding: .9rem 1.1rem;
+        font-weight: 700; font-size: .96rem;
+        display: inline-flex; justify-content: center; align-items: center;
+        min-width: 190px;
+      }
+      .btn-primary { background: var(--brand); color: #fff; }
+      .btn-primary:hover { background: var(--brand-hover); }
+      .btn-secondary { background: #1c1c1c; color: #fff; border: 1px solid #333; }
+      .title { font-size: clamp(1.5rem, 3.2vw, 2.2rem); margin-bottom: .45rem; }
+      .subtitle { color: var(--muted); max-width: 62ch; margin-bottom: 1.2rem; }
+      .product-grid { display: grid; gap: .95rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        overflow: hidden;
+      }
+      .card-media { aspect-ratio: 4/3; background: #202020; }
+      .card-media img { width: 100%; height: 100%; object-fit: cover; }
+      .card-body { padding: .9rem; }
+      .meta { color: var(--muted); font-size: .85rem; margin-top: .2rem; }
+      .desc { color: #dfdfdf; font-size: .93rem; margin-top: .55rem; min-height: 2.6em; }
+      .row { display: flex; justify-content: space-between; align-items: center; margin-top: .65rem; gap: .8rem; }
+      .price { font-weight: 800; }
+      .tag { font-size: .76rem; padding: .2rem .55rem; border-radius: 999px; border: 1px solid #3a3a3a; }
+      .tag.disponible { color: #bfe8d4; border-color: #2f5e49; background: #142e24; }
+      .tag.consultar { color: #f5d9a4; border-color: #5f4b2a; background: #332714; }
+      .tag.oferta { color: #ffb6b6; border-color: #773030; background: #341919; }
+      .feature {
+        background: linear-gradient(155deg, #151515, #101010);
+        border: 1px solid #3c2020;
+        border-radius: var(--radius);
+        padding: 1.1rem;
+      }
+      .simple-list { margin: .75rem 0 0; padding-left: 1rem; color: #e0e0e0; }
+      .simple-list li { margin: .3rem 0; }
+      .delivery-points { display: grid; gap: .7rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+      .point { background: var(--surface-soft); border: 1px solid var(--line); border-radius: 12px; padding: .85rem; }
+      .closing {
+        background:
+          linear-gradient(180deg, rgba(0,0,0,.63), rgba(0,0,0,.78)),
+          url('https://images.unsplash.com/photo-1551024709-8f23befc6cf7?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 1.4rem;
+      }
+      footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+      @media (max-width: 640px) {
+        .hero { min-height: 68vh; }
+        .btn { width: 100%; }
+        .header-inner { padding: .55rem 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-inner">
+        <div>
+          <div class="brand">La Esquina</div>
+          <div class="brand-sub">Carnicería & Distribución · Córdoba Centro</div>
+        </div>
+        <a id="top-order" class="btn btn-primary" href="#">Pedí por WhatsApp</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero-card">
+            <h1>Carne, pollo y elaborados en Córdoba Centro</h1>
+            <p>Pedí por WhatsApp. Envíos en el centro y precios especiales para comercios.</p>
+            <div class="actions">
+              <a id="hero-order" class="btn btn-primary" href="#">Pedir por WhatsApp</a>
+              <a id="hero-wholesale" class="btn btn-secondary" href="#">Cotizar para comercio</a>
+            </div>
+            <p class="trust">Venta al público y atención para comercios gastronómicos.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 class="title">Productos</h2>
+          <p class="subtitle">Calidad, frescura y opciones para tu casa o tu comercio.</p>
+          <div id="product-list" class="product-grid"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container feature">
+          <h2 class="title">¿Tenés un comercio?</h2>
+          <p class="subtitle" style="margin-bottom:.6rem">Cotizamos según lo que consumís por semana. Trabajamos con comercios gastronómicos y buscamos ofrecer precio, calidad y cumplimiento.</p>
+          <ul class="simple-list">
+            <li>Precios especiales por volumen</li>
+            <li>Atención directa</li>
+            <li>Entregas en Córdoba Centro</li>
+            <li>Cotización personalizada</li>
+          </ul>
+          <div class="actions">
+            <a id="wholesale-main" class="btn btn-primary" href="#">Cotizar mi consumo</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 class="title">Envíos</h2>
+          <p class="subtitle">Consultanos por zona, horario y monto mínimo.</p>
+          <div class="delivery-points">
+            <div class="point">📍 Centro y zonas cercanas</div>
+            <div class="point">🏬 Retiro en 9 de Julio y Urquiza</div>
+            <div class="point">🕒 Horarios y disponibilidad por WhatsApp</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container closing">
+          <h2 class="title">¿Querés hacer un pedido?</h2>
+          <p class="subtitle">Escribinos por WhatsApp y te respondemos directo.</p>
+          <div class="actions">
+            <a id="closing-order" class="btn btn-primary" href="#">Pedir ahora</a>
+            <a id="closing-wholesale" class="btn btn-secondary" href="#">Cotizar comercio</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="section">
+      <div class="container">
+        <strong>La Esquina</strong><br />
+        Carnicería & Distribución<br />
+        9 de Julio y Urquiza, Córdoba Centro<br />
+        WhatsApp: 3517585093<br />
+        <small>Precios sujetos a modificación. Consultar disponibilidad.</small>
+      </div>
+    </footer>
+
+    <script>
+      const WHATSAPP_NUMBER = '5493517585093';
+
+      const whatsappMessages = {
+        order: 'Hola, vengo de la página. Quiero hacer un pedido.',
+        wholesale: 'Hola, vengo de la página. Tengo un comercio y quiero cotizar precio según mi consumo semanal.',
+        product: (name) => `Hola, vengo de la página. Quiero consultar por ${name}.`
+      };
+
+      const products = [
+        { name: 'Carne molida', category: 'Carne', price: 'Consultar', unit: 'kg', description: 'Ideal para rellenos, salsas y hamburguesas.', availability: 'consultar', image: 'https://images.unsplash.com/photo-1602476567236-3a77f9e6cc95?auto=format&fit=crop&w=900&q=80', featured: true },
+        { name: 'Milanesas de carne', category: 'Elaborados', price: 'Desde $...', unit: 'kg', description: 'Tiernas, parejas y listas para cocinar.', availability: 'disponible', image: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80', featured: true },
+        { name: 'Milanesas de pollo', category: 'Pollo', price: 'Consultar', unit: 'kg', description: 'Frescas y rendidoras para casa o negocio.', availability: 'disponible', image: 'https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=900&q=80', featured: true },
+        { name: 'Hamburguesas', category: 'Elaborados', price: 'Desde $...', unit: 'pack', description: 'Hamburguesas para consumo diario y comercios.', availability: 'oferta', image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80', featured: true },
+        { name: 'Chorizos', category: 'Parrilla', price: 'Consultar', unit: 'kg', description: 'Seleccionados para parrilla y eventos.', availability: 'disponible', image: 'https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=900&q=80', featured: true },
+        { name: 'Pollo', category: 'Pollo', price: 'Consultar', unit: 'kg', description: 'Cortes y entero, frescura de todos los días.', availability: 'consultar', image: 'https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=900&q=80', featured: true },
+        { name: 'Cerdo', category: 'Cerdo', price: 'Consultar', unit: 'kg', description: 'Cortes seleccionados para cocina o horno.', availability: 'disponible', image: 'https://images.unsplash.com/photo-1600891963935-cd3f6d0b0ac1?auto=format&fit=crop&w=900&q=80', featured: true },
+        { name: 'Cortes para parrilla', category: 'Carne', price: 'Desde $...', unit: 'kg', description: 'Opciones premium para una buena parrilla.', availability: 'disponible', image: 'https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=80', featured: true },
+        { name: 'Carne para empanadas', category: 'Carne', price: 'Consultar', unit: 'kg', description: 'Preparada para producción rápida y pareja.', availability: 'consultar', image: 'https://images.unsplash.com/photo-1576402187878-974f70c890a5?auto=format&fit=crop&w=900&q=80', featured: true }
+      ];
+
+      const waLink = (message) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+      function bindMainLinks() {
+        document.getElementById('top-order').href = waLink(whatsappMessages.order);
+        document.getElementById('hero-order').href = waLink(whatsappMessages.order);
+        document.getElementById('hero-wholesale').href = waLink(whatsappMessages.wholesale);
+        document.getElementById('wholesale-main').href = waLink(whatsappMessages.wholesale);
+        document.getElementById('closing-order').href = waLink(whatsappMessages.order);
+        document.getElementById('closing-wholesale').href = waLink(whatsappMessages.wholesale);
+      }
+
+      function renderProducts() {
+        const target = document.getElementById('product-list');
+        const visible = products.filter((item) => item.featured);
+
+        target.innerHTML = visible.map((item) => `
+          <article class="card">
+            <div class="card-media">${item.image ? `<img src="${item.image}" alt="${item.name}" loading="lazy" />` : ''}</div>
+            <div class="card-body">
+              <h3>${item.name}</h3>
+              <p class="meta">${item.category} · por ${item.unit}</p>
+              <p class="desc">${item.description}</p>
+              <div class="row">
+                <span class="price">${item.price}</span>
+                <span class="tag ${item.availability}">${item.availability}</span>
+              </div>
+              <div class="actions" style="margin-top:.75rem">
+                <a class="btn btn-primary" href="${waLink(whatsappMessages.product(item.name))}">Consultar por WhatsApp</a>
+              </div>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      bindMainLinks();
+      renderProducts();
+    </script>
+  </body>
+</html>
