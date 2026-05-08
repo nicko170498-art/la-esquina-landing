@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Esquina | Carnicería Córdoba Centro | Pedí por WhatsApp</title>
+    <meta
+      name="description"
+      content="La Esquina, carnicería Córdoba Centro: carne, pollo y elaborados. Venta minorista y carne por mayor Córdoba para comercios. Envíos de carne Córdoba Centro y cotización por WhatsApp."
+    />
+    <meta
+      name="keywords"
+      content="carnicería Córdoba Centro, carne por mayor Córdoba, carne para comercios Córdoba, distribuidora de carne Córdoba, milanesas por mayor, carne molida por mayor, hamburguesas para comercios, envíos de carne Córdoba Centro"
+    />
+    <meta property="og:title" content="La Esquina | Carne, pollo y elaborados en Córdoba Centro" />
+    <meta
+      property="og:description"
+      content="Pedí por WhatsApp. Venta al público y precios especiales para comercios gastronómicos."
+    />
+    <meta property="og:type" content="website" />
+    <style>
+      :root {
+        --bg: #0f0f0f;
+        --surface: #171717;
+        --text: #ffffff;
+        --muted: #d6d6d6;
+        --brand: #b10909;
+        --brand-dark: #7f0707;
+        --accent: #1ea66f;
+        --border: #2a2a2a;
+        --max-width: 1120px;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        background: linear-gradient(180deg, #0f0f0f 0%, #101010 30%, #131313 100%);
+        color: var(--text);
+      }
+      a { color: inherit; text-decoration: none; }
+      .container { width: min(100% - 2rem, var(--max-width)); margin-inline: auto; }
+      .section { padding: 2.75rem 0; }
+      .header {
+        position: sticky; top: 0; z-index: 10;
+        backdrop-filter: blur(6px);
+        background: rgba(15, 15, 15, 0.92);
+        border-bottom: 1px solid var(--border);
+      }
+      .header-inner {
+        display: flex; align-items: center; justify-content: space-between;
+        padding: 0.85rem 0;
+        gap: 0.75rem;
+      }
+      .brand { font-weight: 800; letter-spacing: 0.3px; }
+      .badge { font-size: 0.8rem; color: var(--muted); }
+      .hero h1 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.8rem); line-height: 1.15; }
+      .hero p { color: var(--muted); font-size: 1.05rem; max-width: 62ch; }
+      .trust-line { color: #b7f0d7; font-weight: 600; margin-top: 1rem; }
+      .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem;
+        border-radius: 12px; padding: 0.85rem 1rem; font-weight: 700;
+        border: 1px solid transparent;
+      }
+      .btn-primary { background: var(--brand); }
+      .btn-primary:hover { background: var(--brand-dark); }
+      .btn-dark { background: #1f1f1f; border-color: #333; }
+      .btn-dark:hover { background: #2a2a2a; }
+      .grid { display: grid; gap: 1rem; }
+      .products-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 1rem;
+      }
+      .card h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
+      .meta { color: var(--muted); font-size: 0.9rem; }
+      .price { font-size: 1.1rem; font-weight: 800; margin-top: 0.55rem; }
+      .status {
+        display: inline-block;
+        margin-top: 0.5rem;
+        font-size: 0.78rem;
+        padding: 0.25rem 0.5rem;
+        border-radius: 100px;
+        border: 1px solid #3a3a3a;
+      }
+      .status.oferta { color: #ffb4b4; border-color: #7e1a1a; background: #341010; }
+      .status.disponible { color: #b7f0d7; border-color: #1f5f42; background: #123826; }
+      .status.consultar { color: #ffe3b0; border-color: #755216; background: #3d2a0e; }
+      .section-title { margin: 0 0 0.65rem; font-size: clamp(1.4rem, 3.3vw, 2rem); }
+      .section-copy { color: var(--muted); margin: 0 0 1.25rem; }
+      .highlights { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+      .pill {
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        padding: 0.65rem 0.85rem;
+        text-align: center;
+        background: #161616;
+        font-weight: 600;
+      }
+      .how-steps { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+      .step { padding: 1rem; border-left: 3px solid var(--brand); background: #151515; border-radius: 10px; }
+      .wholesale { border: 1px solid #5b1515; background: linear-gradient(160deg, #190f0f, #191919); }
+      .list { padding-left: 1rem; margin: 0.75rem 0 1rem; color: var(--muted); }
+      footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 0.92rem; }
+      @media (max-width: 640px) {
+        .header-inner { flex-direction: column; align-items: flex-start; }
+        .btn { width: 100%; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-inner">
+        <div>
+          <div class="brand">La Esquina</div>
+          <div class="badge">Carnicería & Distribución · Córdoba Centro</div>
+        </div>
+        <a class="btn btn-primary" id="header-order" href="#">💬 Pedí por WhatsApp</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="section hero">
+        <div class="container">
+          <h1>Carne, pollo y elaborados en Córdoba Centro</h1>
+          <p>Estamos en 9 de Julio y Urquiza. Hacé tu pedido por WhatsApp y recibí en el centro y zonas cercanas.</p>
+          <div class="actions">
+            <a class="btn btn-primary" id="hero-order" href="#">💬 Pedir por WhatsApp</a>
+            <a class="btn btn-dark" id="hero-wholesale" href="#">📦 Cotizar para comercio</a>
+          </div>
+          <p class="trust-line">Venta al público y precios especiales para comercios gastronómicos.</p>
+        </div>
+      </section>
+
+      <section class="section" id="productos">
+        <div class="container">
+          <h2 class="section-title">Productos destacados</h2>
+          <p class="section-copy">Elegí productos, revisá estado y pedí por WhatsApp en segundos.</p>
+          <div id="products" class="grid products-grid"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container card wholesale">
+          <h2 class="section-title">¿Tenés un comercio gastronómico?</h2>
+          <p class="section-copy">Trabajamos con rotiserías, bares, parrillas, hamburgueserías, casas de empanadas, pizzerías, sandwicherías, hoteles, comedores y locales de comida. Te armamos una cotización según lo que consumís por semana.</p>
+          <ul class="list">
+            <li>Precios especiales por volumen</li>
+            <li>Entregas en Córdoba Centro y zonas cercanas</li>
+            <li>Productos frescos y elaborados</li>
+            <li>Cotización personalizada</li>
+            <li>Atención directa por WhatsApp</li>
+            <li>Posibilidad de pedido semanal</li>
+          </ul>
+          <a class="btn btn-primary" id="wholesale-btn" href="#">Cotizar consumo semanal</a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Cómo pedir</h2>
+          <div class="grid how-steps">
+            <div class="step"><strong>Paso 1:</strong> Elegí los productos</div>
+            <div class="step"><strong>Paso 2:</strong> Escribinos por WhatsApp</div>
+            <div class="step"><strong>Paso 3:</strong> Retirá o recibí tu pedido</div>
+          </div>
+          <p class="section-copy" style="margin-top:1rem">Hacemos simple el pedido. Nos escribís, te confirmamos disponibilidad, precio y envío.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Envíos en Córdoba Centro</h2>
+          <p class="section-copy">Hacemos envíos en zona centro y alrededores. Consultá disponibilidad según dirección y monto del pedido.</p>
+          <div class="grid highlights">
+            <div class="pill"><strong>Pedido mínimo:</strong> Consultar</div>
+            <div class="pill"><strong>Zona:</strong> Centro y alrededores</div>
+            <div class="pill"><strong>Horarios:</strong> Consultar por WhatsApp</div>
+            <div class="pill"><strong>Retiro en local:</strong> 9 de Julio y Urquiza</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Confianza que suma a cada pedido</h2>
+          <div class="grid highlights">
+            <div class="pill">✅ Calidad y frescura</div>
+            <div class="pill">✅ Atención directa</div>
+            <div class="pill">✅ Precios competitivos</div>
+            <div class="pill">✅ Pedidos por WhatsApp</div>
+            <div class="pill">✅ Venta minorista y mayorista</div>
+            <div class="pill">✅ Entrega en zona centro</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container card">
+          <h2 class="section-title">¿Querés hacer un pedido o cotizar para tu comercio?</h2>
+          <div class="actions">
+            <a class="btn btn-primary" id="final-order" href="#">Pedir ahora</a>
+            <a class="btn btn-dark" id="final-wholesale" href="#">Cotizar mayorista</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="section">
+      <div class="container">
+        <strong>La Esquina</strong><br />
+        Carnicería & Distribución<br />
+        9 de Julio y Urquiza, Córdoba Centro<br />
+        WhatsApp: 3517585093<br />
+        <small>Precios sujetos a modificación. Consultar disponibilidad.</small>
+      </div>
+    </footer>
+
+    <script>
+      const WHATSAPP_NUMBER = '5493517585093';
+      const whatsappMessages = {
+        order: 'Hola, vengo de la página. Quiero hacer un pedido.',
+        wholesale: 'Hola, vengo de la página. Tengo un comercio y quiero cotizar precio mayorista según mi consumo semanal.',
+        wholesaleWeekly: 'Hola, tengo un comercio gastronómico. Quiero cotizar precio mayorista. Consumo aproximadamente: ___ kg por semana.'
+      };
+
+      const products = [
+        { name: 'Carne molida', category: 'Carne', price: 'Consultar', unit: 'kg', description: 'Ideal para comidas, salsas, rellenos y hamburguesas.', status: 'consultar', featured: true },
+        { name: 'Milanesas de carne', category: 'Elaborados', price: 'Consultar', unit: 'kg', description: 'Listas para cocinar, corte tierno y rendidor.', status: 'disponible', featured: true },
+        { name: 'Milanesas de pollo', category: 'Pollo', price: 'Consultar', unit: 'kg', description: 'Frescas, crocantes y prácticas para todo menú.', status: 'oferta', featured: true },
+        { name: 'Hamburguesas', category: 'Elaborados', price: 'Consultar', unit: 'pack', description: 'Hamburguesas para comercios y consumo diario.', status: 'disponible', featured: true },
+        { name: 'Chorizos', category: 'Parrilla', price: 'Consultar', unit: 'kg', description: 'Opciones clásicas para parrilla y eventos.', status: 'disponible', featured: true },
+        { name: 'Pollo', category: 'Pollo', price: 'Consultar', unit: 'kg', description: 'Cortes y entero para cocina o producción.', status: 'consultar', featured: true },
+        { name: 'Cerdo', category: 'Cerdo', price: 'Consultar', unit: 'kg', description: 'Cortes frescos para horno, plancha y parrilla.', status: 'disponible', featured: false },
+        { name: 'Cortes para parrilla', category: 'Carne', price: 'Consultar', unit: 'kg', description: 'Selección para parrillas familiares y gastronómicas.', status: 'disponible', featured: true },
+        { name: 'Cortes para cocina', category: 'Carne', price: 'Consultar', unit: 'kg', description: 'Variedad para guisos, salsas y platos diarios.', status: 'disponible', featured: false },
+        { name: 'Carne para empanadas', category: 'Carne', price: 'Consultar', unit: 'kg', description: 'Preparación lista para casas de empanadas.', status: 'consultar', featured: true }
+      ];
+
+      const waLink = (message) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+      function setLinks() {
+        document.getElementById('header-order').href = waLink(whatsappMessages.order);
+        document.getElementById('hero-order').href = waLink(whatsappMessages.order);
+        document.getElementById('hero-wholesale').href = waLink(whatsappMessages.wholesale);
+        document.getElementById('wholesale-btn').href = waLink(whatsappMessages.wholesaleWeekly);
+        document.getElementById('final-order').href = waLink(whatsappMessages.order);
+        document.getElementById('final-wholesale').href = waLink(whatsappMessages.wholesale);
+      }
+
+      function renderProducts() {
+        const list = document.getElementById('products');
+        const visibleProducts = products.filter((product) => product.featured !== false);
+
+        list.innerHTML = visibleProducts
+          .map((product) => {
+            const productMessage = `Hola, vengo de la página. Quiero pedir: ${product.name}.`;
+            return `
+              <article class="card">
+                <h3>${product.name}</h3>
+                <p class="meta">${product.category} · por ${product.unit}</p>
+                <p>${product.description}</p>
+                <p class="price">${product.price}</p>
+                <span class="status ${product.status}">${product.status}</span>
+                <div style="margin-top:0.9rem">
+                  <a class="btn btn-primary" href="${waLink(productMessage)}">Pedir</a>
+                </div>
+              </article>
+            `;
+          })
+          .join('');
+      }
+
+      setLinks();
+      renderProducts();
+    </script>
+  </body>
+</html>
